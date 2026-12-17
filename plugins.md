@@ -1864,46 +1864,42 @@ Author: Cat-Lady | Category: Gameplay <br>
 
 <details>
 <summary>:blue_book: Plugin readme</summary>
-<blockquote>#### This plugin is a part of upcoming "Endless Sky: Captain's Edition" reboot of the base game. Stay tuned - meanwhile, installing the plugins can help to preview the experience, together or in parts.
-
-# Gatling Ammo Fix
+<blockquote>[h1]This plugin is a part of upcoming "Endless Sky: Captain's Edition" reboot of the base game. Stay tuned - meanwhile, installing the plugins can help to preview the experience, together or in parts.[/h1]
 
 This plugin fixes availability of Gatling Gun Ammo (and its boxes) - being most primitive and easiest to manufacture type of ordnance, it is now available where you would expect it to be (hint: "galactic south" and multipurpose ammo depots).
 
-![Gatling Ammo Image](/gatling-ammo-fix/icon.png?raw=true "Gatling Ammo Image")
 
-
-## Installing
-
+[h1]Installing[/h1]
 
 Check:
 https://github.com/Cat-Lady/Gatling-Ammo-Fix/releases
 
 ...for latest, pre-packaged version.
 
-Unpack to your ES plugins folder. Be sure that you have single ``gatling-ammo-fix`` directory inside your plugins folder, containing ``data`` folder. Directory structure should look like:
 
-```(...)/plugins/gatling-ammo-fix/(.../data/, and other stuff)```
+[b]1.[/b] Unpack [i]boarding-enhancements[/i] to your ES plugins folder. Be sure that you have single [i]gatling-ammo-fix[/i] directory inside your plugins folder, containing [i]data[/i] folder. Directory structure should look like:
 
+[code](...)/plugins/gatling-ammo-fix/(.../data/, and other stuff)[/code]
 
-It **won't** work if the directory structure will be anything like:
+It [b]won't[/b] work if the directory structure will be anything like:
 
-```(...)/plugins/Gatling-Ammo-Fix/gatling-ammo-fix/(...)```
-
-
-## Author
-
-* **Cat Lady**
+[code](...)/plugins/gatling-ammo-fix/gatling-ammo-fix/(...)[/code]
 
 
-## License
+[h1]Author[/h1]
 
-This project is licensed under the GPL3 License - see the [LICENSE.md](LICENSE.md) file for details.
+[list][*][b]Cat Lady[/b][/list]
 
-## Acknowledgments
+
+[h1]License[/h1]
+
+This project is licensed under the GPL3 License - see the LICENSE.md file for details.
+
+
+
+[h1]Acknowledgments[/h1]
 
 "Endless Sky" Development Team and Michael Zahniser; For maintaining and creating the game.
-
 </blockquote>
 </details>
 
@@ -2997,9 +2993,9 @@ Daily update check: <img src='res/img/cross.png' width='15' ></img><br>
 <img src='Working/High DPI/icon.png' height='100'></img><br>
 
 
-[High.DPI.zip](https://github.com/Hecter94/EndlessSky-PluginArchive/releases/download/Latest/High.DPI.zip) | 757.07 mb | 2026-12-15 | [view files](https://github.com/Hecter94/EndlessSky-PluginArchive/tree/main/Working/High%20DPI/) <br>
+[High.DPI.zip](https://github.com/Hecter94/EndlessSky-PluginArchive/releases/download/Latest/High.DPI.zip) | 760.63 mb | 2026-12-17 | [view files](https://github.com/Hecter94/EndlessSky-PluginArchive/tree/main/Working/High%20DPI/) <br>
 Author: Michael Zahniser (Maintained by the ES Community) | Category: Graphics <br>
-[https://github.com/endless-sky/endless-sky-high-dpi](https://github.com/endless-sky/endless-sky-high-dpi) (last commit 2026-12-15) <br>
+[https://github.com/endless-sky/endless-sky-high-dpi](https://github.com/endless-sky/endless-sky-high-dpi) (last commit 2026-12-17) <br>
 
 >Official High-DPI graphics for Endless Sky.
 >
@@ -3309,16 +3305,10 @@ Author: Cat-Lady | Category: Graphics <br>
 
 <details>
 <summary>:blue_book: Plugin readme</summary>
-<blockquote>#### This plugin is a part of upcoming "Endless Sky: Captain's Edition" reboot of the base game. Stay tuned - meanwhile, installing the plugins can help to preview the experience, together or in parts.
-
-# Swizzle Player
-
-This is a small plugin that allow to change player's swizzle in "Endless Sky" - and keep the colour after ES get updates that change goverments.txt data file.
-
-![Swizzle Player Image](/swizzle-player/icon.png?raw=true "Swizzle Player Image")
+<blockquote>This is a small plugin that allow to change player's swizzle in "Endless Sky" - and keep the colour after ES get updates that change goverments.txt data file.
 
 
-## Installing
+[h1]Installing[/h1]
 
 Check:
 https://github.com/Cat-Lady/swizzle-player/releases
@@ -3326,33 +3316,35 @@ https://github.com/Cat-Lady/swizzle-player/releases
 ...for latest, pre-packaged version.
 
 
-**1.** Unpack ``swizzle-player`` to your ES plugins folder. Be sure that you have single ``swizzle-player`` directory inside your plugins folder, containing ``data`` folder. Directory structure should look like:
+[b]1.[/b] Unpack [i]swizzle-player[/i] to your ES plugins folder. Be sure that you have single [i]swizzle-player[/i] directory inside your plugins folder, containing [i]data[/i] folder. Directory structure should look like:
 
-```(...)/plugins/swizzle-player/(.../data/ and other stuff)```
+[code](...)/plugins/swizzle-player/(.../data/, /images/ and other stuff)[/code]
 
+It [b]won't[/b] work if the directory structure will be anything like:
 
-It **won't** work if the directory structure will be anything like:
-
-```(...)/plugins/swizzle-player/swizzle-player/(...)```
-
-
-## Author
-
-* **Cat Lady**
+[code](...)/plugins/swizzle-player/swizzle-player/(...)[/code]
 
 
-## License
 
-This project is licensed under the GPL3 License - see the [LICENSE.md](LICENSE.md) file for details
+[h1]Author[/h1]
 
-## Acknowledgments
+[list][*][b]Cat Lady[/b][/list]
+
+
+
+[h1]License[/h1]
+
+This project is licensed under the GPL3 License - see the LICENSE.md file for details.
+
+
+
+[h1]Acknowledgments[/h1]
 
 "Endless Sky" Development Team and Michael Zahniser; For maintaining and creating the game
 
-![James the Bot](https://github.com/EndlessSkyCommunity/EndlessSky-Discord-Bot) from "endless Sky" discord forum; For easy way to check swizzle numbers, the bazzilion times I needed to do it in the past.
+[url=https://github.com/EndlessSkyCommunity/EndlessSky-Discord-Bot]James the Bot[/url] from "endless Sky" discord forum; For easy way to check swizzle numbers, the bazzilion times I needed to do it in the past.
 
 Iggy Pop for singing "She want's to be your James Bot" (and don't even try to convince me that he meant something else).
-
 </blockquote>
 </details>
 
@@ -5803,7 +5795,7 @@ Daily update check: <img src='res/img/check.png' width='15' ></img><br>
 
 [Shields.Up.zip](https://github.com/Hecter94/EndlessSky-PluginArchive/releases/download/Latest/Shields.Up.zip) | 12.75 mb | 2023-07-27 | [view files](https://github.com/Hecter94/EndlessSky-PluginArchive/tree/main/Working/Shields%20Up/) <br>
 Author: Alphean Boolean | Category: Overhauls <br>
-[https://github.com/Disiuze/alphean-expansion](https://github.com/Disiuze/alphean-expansion) (last commit 2016-08-25) <br>
+[https://github.com/Disiuze/alphean-expansion](https://github.com/Disiuze/alphean-expansion)  <br>
 
 >Say hello to the one and only Shields Up plugin! This iteration of Shields Up is the love-child of quite a few people, as it was worked on by Direstorm and Friendly Neighbor, has a few cool ships from Mdsmestad, was just recently merged with the Alphean's Expansion plugin, and is currently under the care of Derpy Horse.
 >Enjoy playing with dozens of new systems, outfits, and ships across the Milky Way galaxy (and beyond...?) as you encounter strange new alien races never before seen by humanity.
@@ -8908,9 +8900,9 @@ Daily update check: <img src='res/img/cross.png' width='15' ></img><br>
 <img src='Working/Galaxias/icon.png' height='100'></img><br>
 
 
-[Galaxias.zip](https://github.com/Hecter94/EndlessSky-PluginArchive/releases/download/Latest/Galaxias.zip) | 133.34 kb | 2023-07-27 | [view files](https://github.com/Hecter94/EndlessSky-PluginArchive/tree/main/Working/Galaxias/) <br>
+[Galaxias.zip](https://github.com/Hecter94/EndlessSky-PluginArchive/releases/download/Latest/Galaxias.zip) | 139.24 kb | 2026-12-17 | [view files](https://github.com/Hecter94/EndlessSky-PluginArchive/tree/main/Working/Galaxias/) <br>
 Author: mdpiper | Category: Ships <br>
-[https://github.com/mdpiper/galaxias](https://github.com/mdpiper/galaxias) (last commit 2023-03-22) <br>
+[https://github.com/mdpiper/galaxias](https://github.com/mdpiper/galaxias) (last commit 2026-12-16) <br>
 
 >An Endless Sky plugin for the Galaxias fast battlecruiser.
 >
@@ -13300,7 +13292,7 @@ Daily update check: <img src='res/img/check.png' width='15' ></img><br>
 
 [Red.Cross.zip](https://github.com/Hecter94/EndlessSky-PluginArchive/releases/download/Latest/Red.Cross.zip) | 9.11 kb | 2022-10-06 | [view files](https://github.com/Hecter94/EndlessSky-PluginArchive/tree/main/Working/Red%20Cross/) <br>
 Author: SirRailOfGun | Category: Story <br>
-[https://github.com/SirRailOfGun/ES-Red-Cross](https://github.com/SirRailOfGun/ES-Red-Cross) (last commit 2020-11-08) <br>
+[https://github.com/SirRailOfGun/ES-Red-Cross](https://github.com/SirRailOfGun/ES-Red-Cross)  <br>
 
 >This mod is a compiliation of medical-themed outfits and jobs, allowing the player to turn their ships into ambulances.
 >
