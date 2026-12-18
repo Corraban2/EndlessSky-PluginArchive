@@ -202,6 +202,7 @@ Random Expansion|2016-08-25
 Random Human Expansion|2020-05-08
 real.fluff|2024-07-20
 Realistic Solar System|2020-08-11
+Red Cross|2020-11-08
 Reluvethel Potestas|2017-08-07
 Remnant|2020-05-11
 Resized Endless Sky|2021-03-02
@@ -214,6 +215,7 @@ Sci-Fi Flavours|2022-11-06
 sensor|2026-01-22
 Sestor-Expansion|2023-05-05
 sheragi-rebirth|2023-04-02
+Shields Up|2016-08-25
 ShieldsUp Housekeeping|2018-06-21
 ShieldsUp Legacy|2018-06-21
 ShieldsUp Phils Flavours|2018-06-21
