@@ -5795,7 +5795,7 @@ Daily update check: <img src='res/img/check.png' width='15' ></img><br>
 
 [Shields.Up.zip](https://github.com/Hecter94/EndlessSky-PluginArchive/releases/download/Latest/Shields.Up.zip) | 12.75 mb | 2023-07-27 | [view files](https://github.com/Hecter94/EndlessSky-PluginArchive/tree/main/Working/Shields%20Up/) <br>
 Author: Alphean Boolean | Category: Overhauls <br>
-[https://github.com/Disiuze/alphean-expansion](https://github.com/Disiuze/alphean-expansion)  <br>
+[https://github.com/Disiuze/alphean-expansion](https://github.com/Disiuze/alphean-expansion) (last commit 2016-08-25) <br>
 
 >Say hello to the one and only Shields Up plugin! This iteration of Shields Up is the love-child of quite a few people, as it was worked on by Direstorm and Friendly Neighbor, has a few cool ships from Mdsmestad, was just recently merged with the Alphean's Expansion plugin, and is currently under the care of Derpy Horse.
 >Enjoy playing with dozens of new systems, outfits, and ships across the Milky Way galaxy (and beyond...?) as you encounter strange new alien races never before seen by humanity.
@@ -13292,7 +13292,7 @@ Daily update check: <img src='res/img/check.png' width='15' ></img><br>
 
 [Red.Cross.zip](https://github.com/Hecter94/EndlessSky-PluginArchive/releases/download/Latest/Red.Cross.zip) | 9.11 kb | 2022-10-06 | [view files](https://github.com/Hecter94/EndlessSky-PluginArchive/tree/main/Working/Red%20Cross/) <br>
 Author: SirRailOfGun | Category: Story <br>
-[https://github.com/SirRailOfGun/ES-Red-Cross](https://github.com/SirRailOfGun/ES-Red-Cross)  <br>
+[https://github.com/SirRailOfGun/ES-Red-Cross](https://github.com/SirRailOfGun/ES-Red-Cross) (last commit 2020-11-08) <br>
 
 >This mod is a compiliation of medical-themed outfits and jobs, allowing the player to turn their ships into ambulances.
 >
